@@ -1,29 +1,91 @@
-This wiki contains the documentation of the student project “MD Simulation of the liquid film”, which is a course project for the undergraduate course ⚗️ *[FS22 Statistical Physics and Computer Simulation [529-0483-00L]](https://gitlab.ethz.ch/stat-phys-cse-2022/chapters_4-5)* provided in FS22 at the ETHZ.
+This wiki contains the documentation of the student project “Analysis of MD trajectories”, which is a course project for the undergraduate course ⚗️ *[FS22 Statistical Physics and Computer Simulation [529-0483-00L]](https://gitlab.ethz.ch/stat-phys-cse-2022/chapters_4-5)* provided in FS22 at the ETHZ.****
 
 ## Task Description
 
+---
 
-💡**Task 1: Surface structure of a liquid**
+Main goal:   analysing a MD trajectory
 
-A study of the structure of a liquid film can be found in Ref. [1]. An initial configuration of a periodic liquid film (in the x-, y-direction) can be obtained from a homogeneous liquid configuration in a box with lengths a, b, and c by enlarging c such that the atoms do not interact with periodic images in the z-direction.
+💡**Task 1: Formulae for averaging**
 
-Monitor the atom density in the z-direction as a function of time in order to determine
-the stability of the film. Is the stability dependent on the temperature T or the
-Lennard-Jones parameters ε and σ
+Compute the “numerically not accurate formula” A) and the “accurate formula” with the help of partial sums in B2) in the MD program and compare the performance.
 
-[[1] M. Rao and D. Levesque. Surface structure of a liquid film](assets/paper/1.433495.pdf)
+*Computation of variance*
 
-💡**Task 2: Surface tension of a liquid film**
+A).  Numerically not accurate formula
 
-Determine the surface tension of liquid Lennard-Jonesium as a function of temperature by direct simulation of a vapor-liquid coexistence region. Use the formula
+![Untitled](assets/Untitled.png)
 
-![Untitled](assets/images/surfaceTension.png)
+![Untitled](assets/Untitled%201.png)
 
-where Lz is the length of periodic box in the z-direction, perpendicular to the vaporliquid surface, and pxx, pyy and pzz are the diagonal elements of the pressure tensor.
-Literature: Ref. [2].
+✅  only one sequential scan of the series of x_i value is needed
 
-[[2] I. G. Tironi, P. Fontana, and W. F. van Gunsteren. A molecular dynamics
-simulation study of liquid carbon tetrachloride](assets/paper/A_Molecular_Dynamics_Simulation_Study_of_Liquid_Carbon_Tetrachloride.pdf)
+B1).  Numerically accurate formula
 
-## Meeting Schedule
+![Untitled](assets/Untitled%202.png)
 
+⚠️ looping through the series of x_i values is needed in order to
+
+i).  determine the average <x>
+
+ii).  compute the variance
+
+B2). Numerically accurate formula   **[REVISED]**
+
+- using partial sums for a sequential update algorithm
+
+![Untitled](assets/Untitled%203.png)
+
+![Untitled](assets/Untitled%204.png)
+
+![Untitled](assets/Untitled%205.png)
+
+✅  only one sequential scan of the series of x_i values is needed
+
+*BASED ON:      computation of fluctuations ⬇️*
+
+![where <x> is the averages](assets/Untitled%206.png)
+
+where <x> is the averages
+
+💡**Task 2: Computation of correlation functions**
+
+![Untitled](assets/Untitled%207.png)
+
+i).  direct method *(VERSION 2: discrete)*
+
+ii). FFT method *(VERSION 3.2)*
+
+*where for the FFT method routines of a library such as [fftw](http://www.fftw.org/) should be used.*
+
+![Untitled](assets/Untitled%208.png)
+
+![Untitled](assets/Untitled%209.png)
+
+*Computation of the auto correlation function    ——   for quantity x(t)*
+
+![Untitled](assets/Untitled%2010.png)
+
+***Special case:***   x(t) is an atomic quantity
+
+![Untitled](assets/Untitled%2011.png)
+
+![Untitled](assets/Untitled%2012.png)
+
+- Version 3:  faster version        based on convolution theorem
+    - combining the discrete version with a fast Fourier transform (FFT) algorithm, the following formula can be obtained by some inverse transformations subsequently
+
+    ![Untitled](assets/Untitled%2013.png)
+
+    ![Untitled](assets/Untitled%2014.png)
+
+    ![Untitled](assets/Untitled%2015.png)
+
+    ![Untitled](assets/Untitled%2016.png)
+
+
+![Untitled](assets/Untitled%2017.png)
+
+**REFERENCE**
+
+[On the computation of correlation functions.pdf](assets/On_the_computation_of_correlation_functions.pdf)
