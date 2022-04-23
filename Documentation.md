@@ -9,7 +9,6 @@ Main goal:   analysing a MD trajectory
 
 Compute the “numerically not accurate formula” A) and the “accurate formula” with the help of partial sums in B2) in the MD program and compare the performance.
 
-*Computation of variance*
 
 #### A).  Numerically not accurate formula
 
@@ -19,6 +18,7 @@ Compute the “numerically not accurate formula” A) and the “accurate formul
 
 
 ✅  only one sequential scan of the series of x_i value is needed
+---
 
 #### B1).  Numerically accurate formula
 
@@ -32,6 +32,7 @@ i).  determine the average <x>
 
 ii).  compute the variance
 
+---
 #### B2). Numerically accurate formula   **[REVISED]**
 
 - using partial sums for a sequential update algorithm
@@ -47,6 +48,7 @@ ii).  compute the variance
 
 
 ✅  only one sequential scan of the series of x_i values is needed
+---
 
 *BASED ON:      computation of fluctuations ⬇️*
 
@@ -83,14 +85,17 @@ ii). FFT method *(VERSION 3.2)*
 
 
 *Computation of the auto correlation function    ——   for quantity x(t)*
-
+---
 ![Untitled](assets/Untitled%2010.png)
 
 ***Special case:***   x(t) is an atomic quantity
 
 ![Untitled](assets/Untitled%2011.png)
+---
 
 ![Untitled](assets/Untitled%2012.png)
+
+---
 
 - Version 3:  faster version        based on convolution theorem
     - combining the discrete version with a fast Fourier transform (FFT) algorithm, the following formula can be obtained by some inverse transformations subsequently
