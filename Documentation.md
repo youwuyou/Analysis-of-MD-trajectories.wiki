@@ -99,11 +99,11 @@ Task 2.3:  Compare the performance of both methods as a function of the number o
 
     <img src="assets/Untitled%2014.png" width="691.2" height="186.888" >
 
-    <img src="assets/Untitled%2015.png" width="691.2" height="264.936" >
+    <img src="assets/Untitled%2015.png" width="843.2" height="323.2" >
 
-    <img src="assets/Untitled%2016.png" width="691.2" height="311.976" >
+    <img src="assets/Untitled%2016.png" width="847.2" height="382.4" >
 
-    <img src="assets/Untitled%2017.png" width="716.8" height="335.704" >
+    <img src="assets/Untitled%2017.png" width="859.2" height="402.4" >
 
 
 **REFERENCE**
