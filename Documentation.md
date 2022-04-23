@@ -13,7 +13,8 @@ Compute the “numerically not accurate formula” A) and the “accurate formul
 
 #### A).  Numerically not accurate formula
 
-![Untitled](assets/Untitled.png){:height="50%", width="50%"}
+<!-- ![Untitled](assets/Untitled.png){:height="50%", width="50%"} -->
+<img src="assets/Untitled.png" width="370.3" height="88.9" >
 
 ![Untitled](assets/Untitled%201.png)
 
