@@ -15,13 +15,16 @@ Compute the “numerically not accurate formula” A) and the “accurate formul
 
 <img src="assets/Untitled.png" width="423.2" height="101.6" >
 
-![Untitled](assets/Untitled%201.png)
+<img src="assets/Untitled%201.png" width="479.2" height="55.2" >
+
 
 ✅  only one sequential scan of the series of x_i value is needed
 
 #### B1).  Numerically accurate formula
 
-![Untitled](assets/Untitled%202.png)
+<img src="assets/Untitled%202.png" width="453.6" height="193.6" >
+
+
 
 ⚠️ looping through the series of x_i values is needed in order to
 
@@ -33,20 +36,21 @@ ii).  compute the variance
 
 - using partial sums for a sequential update algorithm
 
-![Untitled](assets/Untitled%203.png)
+<img src="assets/Untitled%203.png" width="193.6" height="40.8" >
 
-![Untitled](assets/Untitled%204.png)
 
-![Untitled](assets/Untitled%205.png)
+<img src="assets/Untitled%204.png" width="377.6" height="101.6" >
+
+
+<img src="assets/Untitled%205.png" width="201.6" height="54.4" >
+
+
 
 ✅  only one sequential scan of the series of x_i values is needed
 
 *BASED ON:      computation of fluctuations ⬇️*
 
-![where <x> is the averages](assets/Untitled%206.png)
-
-where <x> is the averages
-
+<img src="assets/Untitled%206.png" width="339.2" height="74.4" >
 
 
 
@@ -91,16 +95,16 @@ Task 2.3:  Compare the performance of both methods as a function of the number o
 - Version 3:  faster version        based on convolution theorem
     - combining the discrete version with a fast Fourier transform (FFT) algorithm, the following formula can be obtained by some inverse transformations subsequently
 
-    ![Untitled](assets/Untitled%2013.png)
+    <img src="assets/Untitled%2013.png" width="624" height="56" >
 
-    ![Untitled](assets/Untitled%2014.png)
+    <img src="assets/Untitled%2014.png" width="691.2" height="186.888" >
 
-    ![Untitled](assets/Untitled%2015.png)
+    <img src="assets/Untitled%2015.png" width="691.2" height="264.936" >
 
-    ![Untitled](assets/Untitled%2016.png)
+    <img src="assets/Untitled%2016.png" width="691.2" height="311.976" >
 
+    <img src="assets/Untitled%2017.png" width="716.8" height="335.704" >
 
-![Untitled](assets/Untitled%2017.png)
 
 **REFERENCE**
 
