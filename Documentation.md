@@ -105,6 +105,10 @@ ii). FFT method *(VERSION 3.2)*
 </pre>
 
 *Computation of the auto correlation function    ——   for quantity x(t)*
+
+
+
+
 ---
 ![Untitled](assets/Untitled%2010.png)
 
