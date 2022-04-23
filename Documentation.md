@@ -18,6 +18,9 @@ Compute the “numerically not accurate formula” A) and the “accurate formul
 
 
 ✅  only one sequential scan of the series of x_i value is needed
+
+
+
 ---
 
 #### B1).  Numerically accurate formula
@@ -48,6 +51,10 @@ ii).  compute the variance
 
 
 ✅  only one sequential scan of the series of x_i values is needed
+
+
+
+
 ---
 
 *BASED ON:      computation of fluctuations ⬇️*
@@ -84,6 +91,12 @@ ii). FFT method *(VERSION 3.2)*
 #### Task 2.3:  Compare the performance of both methods as a function of the number of time frames N_{MD}
 
 
+<pre>
+
+
+
+</pre>
+
 *Computation of the auto correlation function    ——   for quantity x(t)*
 ---
 ![Untitled](assets/Untitled%2010.png)
@@ -92,6 +105,8 @@ ii). FFT method *(VERSION 3.2)*
 
 ![Untitled](assets/Untitled%2011.png)
 ---
+
+
 
 ![Untitled](assets/Untitled%2012.png)
 
