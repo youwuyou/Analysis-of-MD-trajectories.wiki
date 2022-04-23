@@ -61,14 +61,21 @@ ii).  compute the variance
 
 <img src="assets/Untitled%206.png" width="339.2" height="74.4" >
 
+<pre>
 
 
 
 
----
 
 
 
+
+
+
+
+
+
+</pre>
 
 
 
