@@ -66,7 +66,7 @@ ii).  compute the variance
 ### 💡 Task 2: Computation of correlation functions
 
 
-Task 2.1: Compute the velocity auto correction function of the Lennard-Jones atoms using two different methods
+#### Task 2.1: Compute the velocity auto correction function of the Lennard-Jones atoms using two different methods
 
 
 i).  direct method *(VERSION 2: discrete)*
@@ -76,10 +76,10 @@ ii). FFT method *(VERSION 3.2)*
 *where for the FFT method routines of a library such as [fftw](http://www.fftw.org/) should be used.*
 
 
-Task 2.2:  Modify the MD program such that the atomic velocities are written to disk in a similar way as the atomic coordinates (trajectories) can be written to disk
+#### Task 2.2:  Modify the MD program such that the atomic velocities are written to disk in a similar way as the atomic coordinates (trajectories) can be written to disk
 
 
-Task 2.3:  Compare the performance of both methods as a function of the number of time frames N_{MD}
+#### Task 2.3:  Compare the performance of both methods as a function of the number of time frames N_{MD}
 
 
 *Computation of the auto correlation function    ——   for quantity x(t)*
