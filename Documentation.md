@@ -13,7 +13,7 @@ Compute the “numerically not accurate formula” A) and the “accurate formul
 
 #### A).  Numerically not accurate formula
 
-![Untitled](assets/Untitled.png)
+![Untitled](assets/Untitled.png){:height="50%", width="50%"}
 
 ![Untitled](assets/Untitled%201.png)
 
