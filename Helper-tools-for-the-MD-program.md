@@ -1,14 +1,14 @@
-# Helpful Commands
-## a). Background jobs
+## Helpful Commands
+### a). Background jobs
 <img src="https://user-images.githubusercontent.com/82619264/164934284-111ee5de-83a8-4430-b84c-324c5394663f.png" height="131.2" width="726.4">
 
 
 
 
 
-# Helpful Scripts
+## Helpful Scripts
 
-## i). `energy.py` 
+### i). `energy.py` 
 - locates under the `/scripts` directory
 - used for extracting energy trajectories without additional information printed
 ```
@@ -24,7 +24,7 @@ STEP TIME E-TOTAL E-KINETIC E-POTENTIAL VIRIAL PRESSURE SCALE-T
 ```
 
 
-## ii). `gr.py` 
+### ii). `gr.py` 
 - useful output format for gnuplot or xmgrace
 
 ```
