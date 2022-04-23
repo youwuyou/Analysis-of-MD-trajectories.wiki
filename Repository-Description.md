@@ -177,10 +177,3 @@ In our program we utilize the dimensionless quantities (reduced units) and apply
 
 ## Optional task
 - Restruction of the code
-
-
-
-- Helpful tools possible (TODO): 
-  * post-processing tools
-  * smarter input generation tools
-  * easy-to-use graphical front end 
