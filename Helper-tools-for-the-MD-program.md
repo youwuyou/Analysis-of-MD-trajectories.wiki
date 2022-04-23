@@ -1,6 +1,6 @@
 # Helpful Commands
 ## a). Background jobs
-![image](https://user-images.githubusercontent.com/82619264/164934284-111ee5de-83a8-4430-b84c-324c5394663f.png)
+<img src="https://user-images.githubusercontent.com/82619264/164934284-111ee5de-83a8-4430-b84c-324c5394663f.png" height="131.2" width="726.4">
 
 
 
