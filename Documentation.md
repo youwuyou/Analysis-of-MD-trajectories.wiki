@@ -5,7 +5,7 @@ This wiki contains the documentation of the student project “Analysis of MD tr
 
 Main goal:   analysing a MD trajectory
 
-💡**Task 1: Formulae for averaging**
+### 💡Task 1: Formulae for averaging
 
 Compute the “numerically not accurate formula” A) and the “accurate formula” with the help of partial sums in B2) in the MD program and compare the performance.
 
@@ -59,7 +59,7 @@ where <x> is the averages
 
 
 
-💡**Task 2: Computation of correlation functions**
+### 💡 Task 2: Computation of correlation functions
 
 ![Untitled](assets/Untitled%207.png)
 
