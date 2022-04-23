@@ -11,7 +11,7 @@ Compute the “numerically not accurate formula” A) and the “accurate formul
 
 *Computation of variance*
 
-A).  Numerically not accurate formula
+#### A).  Numerically not accurate formula
 
 ![Untitled](assets/Untitled.png)
 
@@ -19,7 +19,7 @@ A).  Numerically not accurate formula
 
 ✅  only one sequential scan of the series of x_i value is needed
 
-B1).  Numerically accurate formula
+#### B1).  Numerically accurate formula
 
 ![Untitled](assets/Untitled%202.png)
 
@@ -29,7 +29,7 @@ i).  determine the average <x>
 
 ii).  compute the variance
 
-B2). Numerically accurate formula   **[REVISED]**
+#### B2). Numerically accurate formula   **[REVISED]**
 
 - using partial sums for a sequential update algorithm
 
