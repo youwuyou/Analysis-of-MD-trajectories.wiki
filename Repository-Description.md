@@ -172,6 +172,14 @@ In our program we utilize the dimensionless quantities (reduced units) and apply
 | **TrajectoryOutputInterval** | **controls writing of trajectory to coords.traj, every TrajectoryOutputInterval (> 0) steps a time frame is written to file** |
 
 
+## Appendix - Atom-atom interaction parameters
+![image](https://user-images.githubusercontent.com/82619264/166637291-0a418779-6dde-449d-91f9-7bc59b1ae25e.png)
+
+
+
+## Appendix - Phase diagram of Lennard-Jonesium
+![image](https://user-images.githubusercontent.com/82619264/166637729-590b26a5-593e-4cdd-a445-e0c844b179c2.png)
+
 
 
 
