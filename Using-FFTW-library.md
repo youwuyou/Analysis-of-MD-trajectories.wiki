@@ -1,3 +1,7 @@
+## FFTW library
+an efficient FFT library written in C and OCaml, directly callable from C++
+
+
 ## Download and setup
 STEP 0: Download the tar file named `fftw-3.3.10.tar.gz` from the [official site](https://www.fftw.org/download.html)
 
@@ -21,7 +25,7 @@ STEP 4: run the following commands
 
 ## Using the library
 
-:books: include fftw3.h in the source files when using the lib
+:books: include `fftw3.h` in the source files when using the lib
 
 ### Option 1: explicitly linking against the lib
 `g++ -o fftw_example main.cpp -lfftw3` 
@@ -33,5 +37,5 @@ _What does the flag -l<libname> do?_
 
 
 
-
-
+## Basic library routines
+TODO
