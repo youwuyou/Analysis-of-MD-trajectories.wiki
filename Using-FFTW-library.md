@@ -19,4 +19,19 @@ STEP 4: run the following commands
 => now we should be able to see `libfftw3.a` and some other files under `usr/local/lib` (Ubuntu)
 
 
+## Using the library
+
+:books: include fftw3.h in the source files when using the lib
+
+### Option 1: explicitly linking against the lib
+`g++ -o fftw_example main.cpp -lfftw3` 
+
+_What does the flag -l<libname> do?_
+
+- “-l<libName>”: Makes compiler search the library <lib name> for unresolved names when linking
+
+
+
+
+
 
