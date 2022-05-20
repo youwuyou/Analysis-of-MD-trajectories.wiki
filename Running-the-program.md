@@ -28,6 +28,23 @@ Sample input file
                             0                          2                          5
 ```
 
+## Output file
+There are already 
+
+
+`coords.final`
+![image](https://user-images.githubusercontent.com/82619264/169520475-302d01d7-6750-4f4a-90bc-67f9981bfbe9.png)
+
+
+`coords.traj`
+![image](https://user-images.githubusercontent.com/82619264/169520487-eb679883-3b8b-4a08-966e-3e998540d392.png)
+
+
+`velocities.traj`
+![image](https://user-images.githubusercontent.com/82619264/169520512-1cd90cda-bd56-4b62-9b85-15cb142e8a4f.png)
+
+
+
 
 ## Abbreviations used in the MD program
 
