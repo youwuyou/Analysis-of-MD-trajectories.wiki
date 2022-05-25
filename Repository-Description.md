@@ -1,7 +1,3 @@
-**:collision: UNDER CONSTRUCTION...**
-
-_edit me to document down the design of the project frameworks_
-
 # Program Description
 
 
