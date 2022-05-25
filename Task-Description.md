@@ -136,3 +136,7 @@ ii). FFT method *(VERSION 3.2)*
 **REFERENCE**
 
 [On the computation of correlation functions.pdf](assets/On_the_computation_of_correlation_functions.pdf)
+[Correlations in the Motion of Atoms in Liquid Argon.pdf](https://github.com/youwuyou/Analysis-of-MD-trajectories/files/8772019/paper1_1964.pdf)
+[On the Computation of Correlation Functions in Molecular Dynamics Experiments.pdf](https://github.com/youwuyou/Analysis-of-MD-trajectories/files/8772027/paper2_1976.pdf)
+
+
