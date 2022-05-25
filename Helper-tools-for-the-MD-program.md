@@ -37,8 +37,3 @@ OUTPUT FORMAT:
 R g(R)
 ```
 
-
-## Other helpful tools possible (TODO): 
-  * post-processing tools
-  * smarter input generation tools
-  * easy-to-use graphical front end 
