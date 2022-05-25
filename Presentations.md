@@ -22,7 +22,7 @@ A. for the formula of cor_FFT, it was a bit confusing what should be plugged int
 - Possible restrictions of the implementation:
 
 
-Show results that demonstrate that the extension is correct.
+- Show results that demonstrate that the extension is correct.
 
 A. The results are correct by comparing the VAC obtained using two different approaches, we can see that they match up pretty well
 
